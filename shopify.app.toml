@@ -31,6 +31,11 @@ scopes = "read_customers,read_inventory,read_locations,read_products,write_disco
 optional_scopes = [ ]
 use_legacy_install_flow = false
 
+[network_access]
+# The VIP price theme block only loads its own asset from Shopify's CDN and
+# makes no external requests, so no outside origins are allowed.
+allowed_sources = [ ]
+
 [auth]
 redirect_urls = [
   "https://migration.letvarsolution.com/auth/callback",
